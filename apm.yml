@@ -1,5 +1,5 @@
 name: devbox-apm
-version: 0.8.0
+version: 0.9.0
 description: DevBox agentic toolkit — curated MCP servers and skills for Claude Code and cross-runtime agents
 author: mstlaure
 owner: mstlaure
@@ -11,16 +11,16 @@ includes: auto
 dependencies:
   apm:
     - obra/superpowers
-    - anthropics/claude-code/plugins/code-review
-    - anthropics/claude-code/plugins/security-guidance
-    - anthropics/claude-code/plugins/frontend-design
-    - anthropics/claude-code/plugins/feature-dev
-    - anthropics/claude-code/plugins/commit-commands
-    - anthropics/claude-code/plugins/pr-review-toolkit
+    - anthropics/claude-plugins-official/plugins/code-review
+    - anthropics/claude-plugins-official/plugins/security-guidance
+    - anthropics/claude-plugins-official/plugins/frontend-design
+    - anthropics/claude-plugins-official/plugins/feature-dev
+    - anthropics/claude-plugins-official/plugins/commit-commands
+    - anthropics/claude-plugins-official/plugins/pr-review-toolkit
     - git: https://github.com/likec4/likec4.git
       path: skills/likec4-dsl
-      ref: v1.60.0
-    - temporalio/skill-temporal-developer#v0.6.3
+      ref: v1.61.1
+    - temporalio/skill-temporal-developer#v0.7.0
 
   mcp:
     - io.github.github/github-mcp-server
